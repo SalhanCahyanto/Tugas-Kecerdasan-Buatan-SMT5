@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.9761904761904762,
+  "precision": 0.978174603174603,
+  "recall": 0.9761904761904762,
+  "f1_score": 0.9764435242696111,
+  "classification_report": "                          precision    recall  f1-score   support\n\nPrioritas Bantuan Tinggi       0.92      1.00      0.96        11\nPrioritas Bantuan Sedang       1.00      0.96      0.98        23\nPrioritas Bantuan Rendah       1.00      1.00      1.00         8\n\n                accuracy                           0.98        42\n               macro avg       0.97      0.99      0.98        42\n            weighted avg       0.98      0.98      0.98        42\n"
+}
